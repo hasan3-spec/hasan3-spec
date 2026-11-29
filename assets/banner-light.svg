@@ -71,18 +71,18 @@
     </g>
 
     <g transform="translate(46, 44)">
-      <rect x="0" y="0" width="228" height="26" rx="13" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+      <rect x="0" y="0" width="132" height="26" rx="13" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
       <circle cx="15" cy="13" r="4" fill="#387068" class="pulse"/>
-      <text x="27" y="17" fill="#334155" font-size="11.5" class="mono">@hasan3-spec // tokyo-day</text>
+      <text x="27" y="17" fill="#334155" font-size="11.5" class="mono">@hasan3-spec</text>
 
       <text x="0" y="76" fill="#1e293b" font-size="38" font-weight="700" letter-spacing="-0.6" class="sans">Hasan Umut</text>
       <text x="0" y="106" fill="#2e7de9" font-size="15.5" font-weight="600" class="sans">
-        Deep Learning  ·  Computer Vision  ·  Explainable Medical AI
+        Computer Engineering  ·  AI &amp; Software Development
       </text>
 
       <line x1="0" y1="128" x2="540" y2="128" stroke="#cbd5e1" stroke-width="1"/>
       <text x="0" y="152" fill="#475569" font-size="12" class="mono">
-        <tspan fill="#7847bd">focus</tspan><tspan fill="#94a3b8">:</tspan> PyTorch, Representation Learning, XAI &amp; Model Robustness
+        <tspan fill="#7847bd">focus</tspan><tspan fill="#94a3b8">:</tspan> Algorithms, Software Engineering, Deep Learning &amp; Computer Vision
       </text>
     </g>
 
