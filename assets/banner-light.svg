@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 226" width="900" height="226" role="img" aria-label="Hasan Umut — Computer Engineering &amp; AI">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="60%" stop-color="#f1f5f9"/>
+      <stop offset="100%" stop-color="#eef2ff"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="80%" cy="28%" r="48%">
+      <stop offset="0%" stop-color="#2e7de9" stop-opacity="0.14"/>
+      <stop offset="55%" stop-color="#7847bd" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#f8fafc" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2e7de9"/>
+      <stop offset="50%" stop-color="#7847bd"/>
+      <stop offset="100%" stop-color="#007197"/>
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#94a3b8" fill-opacity="0.32"/>
+    </pattern>
+    <clipPath id="cardClip">
+      <rect width="900" height="226" rx="14"/>
+    </clipPath>
+    <style>
+      @keyframes pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      .pulse { animation: pulse 2.4s ease-in-out infinite; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="900" height="226" fill="url(#bg)"/>
+    <rect width="900" height="226" fill="url(#dots)"/>
+    <rect width="900" height="226" fill="url(#glow1)"/>
+    <rect x="0" y="0" width="900" height="3" fill="url(#accent)"/>
+
+    <g stroke-width="1.2" fill="none">
+      <line x1="650" y1="62" x2="720" y2="48" stroke="#2e7de9" stroke-opacity="0.28"/>
+      <line x1="650" y1="62" x2="720" y2="104" stroke="#2e7de9" stroke-opacity="0.22"/>
+      <line x1="650" y1="114" x2="720" y2="48" stroke="#2e7de9" stroke-opacity="0.18"/>
+      <line x1="650" y1="114" x2="720" y2="104" stroke="#7847bd" stroke-opacity="0.34"/>
+      <line x1="650" y1="114" x2="720" y2="158" stroke="#2e7de9" stroke-opacity="0.24"/>
+      <line x1="650" y1="166" x2="720" y2="104" stroke="#007197" stroke-opacity="0.22"/>
+      <line x1="650" y1="166" x2="720" y2="158" stroke="#007197" stroke-opacity="0.30"/>
+      <line x1="720" y1="48" x2="790" y2="78" stroke="#7847bd" stroke-opacity="0.30"/>
+      <line x1="720" y1="48" x2="790" y2="138" stroke="#2e7de9" stroke-opacity="0.18"/>
+      <line x1="720" y1="104" x2="790" y2="78" stroke="#007197" stroke-opacity="0.32"/>
+      <line x1="720" y1="104" x2="790" y2="138" stroke="#7847bd" stroke-opacity="0.32"/>
+      <line x1="720" y1="158" x2="790" y2="78" stroke="#2e7de9" stroke-opacity="0.18"/>
+      <line x1="720" y1="158" x2="790" y2="138" stroke="#007197" stroke-opacity="0.30"/>
+      <line x1="790" y1="78" x2="846" y2="108" stroke="#387068" stroke-opacity="0.45"/>
+      <line x1="790" y1="138" x2="846" y2="108" stroke="#387068" stroke-opacity="0.45"/>
+    </g>
+
+    <g>
+      <circle cx="650" cy="62" r="4.5" fill="#ffffff" stroke="#2e7de9" stroke-width="1.8"/>
+      <circle cx="650" cy="114" r="5" fill="#2e7de9"/>
+      <circle cx="650" cy="166" r="4.5" fill="#ffffff" stroke="#007197" stroke-width="1.8"/>
+      <circle cx="720" cy="48" r="4.5" fill="#ffffff" stroke="#7847bd" stroke-width="1.8"/>
+      <circle cx="720" cy="104" r="5.5" fill="#7847bd"/>
+      <circle cx="720" cy="158" r="4.5" fill="#ffffff" stroke="#2e7de9" stroke-width="1.8"/>
+      <circle cx="790" cy="78" r="5" fill="#007197"/>
+      <circle cx="790" cy="138" r="5" fill="#ffffff" stroke="#7847bd" stroke-width="1.8"/>
+      <circle cx="846" cy="108" r="11" fill="#387068" fill-opacity="0.14"/>
+      <circle cx="846" cy="108" r="5.5" fill="#387068"/>
+    </g>
+
+    <g transform="translate(46, 40)">
+      <rect x="0" y="0" width="132" height="26" rx="13" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+      <circle cx="15" cy="13" r="4" fill="#387068" class="pulse"/>
+      <text x="27" y="17" fill="#334155" font-size="11.5" class="mono">@hasan3-spec</text>
+
+      <text x="0" y="75" fill="#1e293b" font-size="38" font-weight="700" letter-spacing="-0.6" class="sans">Hasan Umut</text>
+      <text x="0" y="105" fill="#2e7de9" font-size="15.5" font-weight="600" class="sans">
+        Computer Engineering  ·  AI &amp; Software Development
+      </text>
+
+      <line x1="0" y1="125" x2="540" y2="125" stroke="#cbd5e1" stroke-width="1"/>
+      <text x="0" y="148" fill="#475569" font-size="12" class="mono">
+        Building reliable software, algorithms &amp; deep learning systems.
+      </text>
+    </g>
+
+    <rect x="0.5" y="0.5" width="899" height="225" rx="14" fill="none" stroke="#cbd5e1" stroke-width="1"/>
+  </g>
+</svg>
