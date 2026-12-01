@@ -7,7 +7,7 @@
 ### About
 
 <p align="center">
-  <img src="./assets/identity-hud.svg" alt="Hasan Umut — Identity and Core Domains HUD" width="100%" />
+  <img src="./assets/about-terminal.svg" alt="Animated Terminal Bio — Hasan Umut" width="100%" />
 </p>
 
 <br/>
