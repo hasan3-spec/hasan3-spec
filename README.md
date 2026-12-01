@@ -6,16 +6,9 @@
 
 ### About
 
-```yaml
-   ██╗  ██╗██╗   ██╗    hasan@linux
-   ██║  ██║██║   ██║    ----------------------------------------------
-   ███████║██║   ██║    Role     : Computer Engineering Student
-   ██╔══██║██║   ██║    Location : Türkiye
-   ██║  ██║╚██████╔╝    Focus    : Deep Learning · Computer Vision
-   ╚═╝  ╚═╝ ╚═════╝     Systems  : Algorithms · OOP · Databases · Linux
-                        Stack    : Python · PyTorch · C/C++ · Java · SQL
-    ■ ■ ■ ■ ■ ■ ■       Mindset  : Measure carefully, ship reproducibly.
-```
+<p align="center">
+  <img src="./assets/about-terminal.svg" alt="Animated Terminal Bio — Hasan Umut" width="100%" />
+</p>
 
 <br/>
 
