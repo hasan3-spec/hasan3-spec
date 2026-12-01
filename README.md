@@ -67,14 +67,10 @@ class HasanUmut:
 
 <br/>
 
-### 3D Contribution Skyline
+### System & Signal HUD
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hasan3-spec/hasan3-spec/output/profile-night-view.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hasan3-spec/hasan3-spec/output/profile-night-view.svg" />
-    <img alt="3D Contribution Skyline" src="https://raw.githubusercontent.com/hasan3-spec/hasan3-spec/output/profile-night-view.svg" width="100%" />
-  </picture>
+  <img src="./assets/terminal-wave.svg" alt="Animated Linux Terminal and Neon Signal Wave" width="100%" />
 </p>
 
 <br/>

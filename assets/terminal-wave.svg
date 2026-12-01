@@ -1,0 +1,198 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 256" width="900" height="256" role="img" aria-label="Animated Linux Terminal and Neon Signal Wave">
+  <defs>
+    <linearGradient id="winBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07101c"/>
+      <stop offset="55%" stop-color="#0a1626"/>
+      <stop offset="100%" stop-color="#0d1d31"/>
+    </linearGradient>
+    <linearGradient id="topBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0c1a2c"/>
+      <stop offset="100%" stop-color="#091423"/>
+    </linearGradient>
+    <linearGradient id="cyanLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#38bdf8" stop-opacity="0.9"/>
+      <stop offset="75%" stop-color="#818cf8" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+    <linearGradient id="waveFill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-10%" y="-30%" width="120%" height="160%">
+      <feGaussianBlur stdDeviation="2.6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <pattern id="scopeGrid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <path d="M 22 0 L 0 0 0 22" fill="none" stroke="#1e3a5f" stroke-opacity="0.38" stroke-width="0.8"/>
+    </pattern>
+    <clipPath id="winClip">
+      <rect width="900" height="256" rx="14"/>
+    </clipPath>
+    <clipPath id="scopeClip">
+      <rect x="556" y="54" width="320" height="126" rx="8"/>
+    </clipPath>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.3; }
+      }
+      @keyframes scrollWave1 {
+        0% { transform: translateX(0px); }
+        100% { transform: translateX(-160px); }
+      }
+      @keyframes scrollWave2 {
+        0% { transform: translateX(0px); }
+        100% { transform: translateX(-160px); }
+      }
+      @keyframes bar1 { 0%, 100% { transform: scaleY(0.45); } 50% { transform: scaleY(1.0); } }
+      @keyframes bar2 { 0%, 100% { transform: scaleY(0.95); } 50% { transform: scaleY(0.35); } }
+      @keyframes bar3 { 0%, 100% { transform: scaleY(0.60); } 50% { transform: scaleY(1.0); } }
+      @keyframes bar4 { 0%, 100% { transform: scaleY(0.85); } 50% { transform: scaleY(0.40); } }
+      @keyframes bar5 { 0%, 100% { transform: scaleY(0.50); } 50% { transform: scaleY(0.92); } }
+      @keyframes scanBeam {
+        0% { transform: translateX(0px); opacity: 0.15; }
+        50% { opacity: 0.55; }
+        100% { transform: translateX(320px); opacity: 0.15; }
+      }
+      .cursor { animation: blink 1.05s steps(1, end) infinite; }
+      .liveDot { animation: pulseDot 2s ease-in-out infinite; }
+      .wave1 { animation: scrollWave1 2.8s linear infinite; }
+      .wave2 { animation: scrollWave2 4.2s linear infinite; }
+      .beam  { animation: scanBeam 3.6s ease-in-out infinite; }
+      .eq { transform-box: fill-box; transform-origin: bottom center; }
+      .b1 { animation: bar1 1.1s ease-in-out infinite; }
+      .b2 { animation: bar2 0.9s ease-in-out infinite; }
+      .b3 { animation: bar3 1.3s ease-in-out infinite; }
+      .b4 { animation: bar4 1.0s ease-in-out infinite; }
+      .b5 { animation: bar5 1.2s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#winClip)">
+    <!-- Window Body -->
+    <rect width="900" height="256" fill="url(#winBg)"/>
+
+    <!-- Titlebar -->
+    <rect width="900" height="36" fill="url(#topBar)"/>
+    <line x1="0" y1="36" x2="900" y2="36" stroke="#1e3a5f" stroke-width="1"/>
+    <rect x="0" y="0" width="900" height="2" fill="url(#cyanLine)"/>
+
+    <!-- Window traffic lights -->
+    <circle cx="22" cy="18" r="5.5" fill="#fb7185" fill-opacity="0.88"/>
+    <circle cx="40" cy="18" r="5.5" fill="#fbbf24" fill-opacity="0.88"/>
+    <circle cx="58" cy="18" r="5.5" fill="#34d399" fill-opacity="0.88"/>
+
+    <!-- Window title -->
+    <text x="450" y="22" text-anchor="middle" fill="#94a3b8" font-size="12" class="mono">hasan@linux: ~/workspace — zsh</text>
+
+    <!-- Live pill top-right -->
+    <rect x="814" y="8" width="66" height="20" rx="10" fill="#07101c" stroke="#1e3a5f" stroke-width="1"/>
+    <circle cx="827" cy="18" r="3.2" fill="#34d399" class="liveDot"/>
+    <text x="836" y="22" fill="#7dd3fc" font-size="10.5" font-weight="600" class="mono">LIVE</text>
+
+    <!-- Vertical split divider -->
+    <line x1="536" y1="48" x2="536" y2="240" stroke="#1e3a5f" stroke-opacity="0.65" stroke-width="1"/>
+
+    <!-- LEFT PANE: Terminal Session -->
+    <g transform="translate(24, 62)" class="mono" font-size="12.5">
+      <!-- Command 1 -->
+      <text x="0" y="0">
+        <tspan fill="#34d399">hasan@linux</tspan><tspan fill="#64748b">:</tspan><tspan fill="#38bdf8">~</tspan><tspan fill="#64748b">$</tspan>
+        <tspan fill="#e2e8f0"> neofetch --minimal</tspan>
+      </text>
+
+      <!-- Output 1 -->
+      <text x="12" y="24"><tspan fill="#38bdf8">user</tspan><tspan fill="#475569">   :: </tspan><tspan fill="#e2e8f0">Hasan Umut (@hasan3-spec)</tspan></text>
+      <text x="12" y="45"><tspan fill="#38bdf8">major</tspan><tspan fill="#475569">  :: </tspan><tspan fill="#cbd5e1">Computer Engineering</tspan></text>
+      <text x="12" y="66"><tspan fill="#38bdf8">focus</tspan><tspan fill="#475569">  :: </tspan><tspan fill="#cbd5e1">Deep Learning · Computer Vision · Systems</tspan></text>
+
+      <!-- Command 2 -->
+      <text x="0" y="98">
+        <tspan fill="#34d399">hasan@linux</tspan><tspan fill="#64748b">:</tspan><tspan fill="#38bdf8">~</tspan><tspan fill="#64748b">$</tspan>
+        <tspan fill="#e2e8f0"> cat status.log</tspan>
+      </text>
+
+      <!-- Output 2 -->
+      <text x="12" y="122"><tspan fill="#818cf8">[OK]</tspan><tspan fill="#cbd5e1"> Building clean, reproducible AI &amp; software projects</tspan></text>
+      <text x="12" y="143"><tspan fill="#34d399">[UP]</tspan><tspan fill="#94a3b8"> Stack: Python · PyTorch · C/C++ · Java · SQL · Linux</tspan></text>
+
+      <!-- Active Prompt + Blinking Cursor -->
+      <text x="0" y="174">
+        <tspan fill="#34d399">hasan@linux</tspan><tspan fill="#64748b">:</tspan><tspan fill="#38bdf8">~</tspan><tspan fill="#64748b">$</tspan>
+      </text>
+      <rect x="116" y="162" width="8.5" height="15" rx="1.5" fill="#38bdf8" class="cursor"/>
+    </g>
+
+    <!-- RIGHT PANE: Neon Oscilloscope & Telemetry -->
+    <g>
+      <!-- Scope background box -->
+      <rect x="556" y="54" width="320" height="126" rx="8" fill="#050c16" stroke="#1e3a5f" stroke-width="1"/>
+      <g clip-path="url(#scopeClip)">
+        <rect x="556" y="54" width="320" height="126" fill="url(#scopeGrid)"/>
+        <!-- Center baseline -->
+        <line x1="556" y1="117" x2="876" y2="117" stroke="#38bdf8" stroke-opacity="0.22" stroke-dasharray="4 4" stroke-width="1"/>
+
+        <!-- Vertical scan highlight beam -->
+        <rect x="556" y="54" width="2" height="126" fill="#38bdf8" fill-opacity="0.45" class="beam"/>
+
+        <!-- Secondary indigo harmonic sine wave (exact 160px seamless period) -->
+        <g class="wave2">
+          <path d="M 556 117 Q 596 73, 636 117 T 716 117 T 796 117 T 876 117 T 956 117 T 1036 117"
+                fill="none" stroke="#818cf8" stroke-opacity="0.45" stroke-width="1.6"/>
+        </g>
+
+        <!-- Primary glowing cyan neural pulse wave (exact 160px seamless period) -->
+        <g class="wave1">
+          <path d="M 556 117 L 598 117 L 610 104 L 622 132 L 636 74 L 650 144 L 662 112 L 674 117 L 716 117
+                   L 758 117 L 770 104 L 782 132 L 796 74 L 810 144 L 822 112 L 834 117 L 876 117
+                   L 918 117 L 930 104 L 942 132 L 956 74 L 970 144 L 982 112 L 994 117 L 1036 117
+                   L 1036 180 L 556 180 Z"
+                fill="url(#waveFill)"/>
+          <path d="M 556 117 L 598 117 L 610 104 L 622 132 L 636 74 L 650 144 L 662 112 L 674 117 L 716 117
+                   L 758 117 L 770 104 L 782 132 L 796 74 L 810 144 L 822 112 L 834 117 L 876 117
+                   L 918 117 L 930 104 L 942 132 L 956 74 L 970 144 L 982 112 L 994 117 L 1036 117"
+                fill="none" stroke="url(#waveGrad1)" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" filter="url(#glow)"/>
+        </g>
+      </g>
+
+      <!-- Scope corner labels -->
+      <text x="568" y="71" fill="#38bdf8" font-size="10" font-weight="600" class="mono">SIGNAL // NEURAL_BUS</text>
+      <text x="864" y="71" text-anchor="end" fill="#64748b" font-size="10" class="mono">60Hz</text>
+
+      <!-- Bottom Telemetry Tiles -->
+      <rect x="556" y="192" width="154" height="44" rx="8" fill="#050c16" stroke="#1e3a5f" stroke-width="1"/>
+      <text x="568" y="210" fill="#64748b" font-size="9.5" class="mono">ENGINE</text>
+      <text x="568" y="227" fill="#7dd3fc" font-size="12" font-weight="600" class="mono">PyTorch · CUDA</text>
+
+      <rect x="722" y="192" width="154" height="44" rx="8" fill="#050c16" stroke="#1e3a5f" stroke-width="1"/>
+      <text x="734" y="210" fill="#64748b" font-size="9.5" class="mono">ACTIVITY</text>
+      <text x="734" y="227" fill="#34d399" font-size="12" font-weight="600" class="mono">ONLINE</text>
+
+      <!-- Animated mini equalizer bars inside right tile -->
+      <g transform="translate(822, 206)">
+        <rect x="0"  y="0" width="5" height="20" rx="1.5" fill="#38bdf8" class="eq b1"/>
+        <rect x="9"  y="0" width="5" height="20" rx="1.5" fill="#22d3ee" class="eq b2"/>
+        <rect x="18" y="0" width="5" height="20" rx="1.5" fill="#818cf8" class="eq b3"/>
+        <rect x="27" y="0" width="5" height="20" rx="1.5" fill="#38bdf8" class="eq b4"/>
+        <rect x="36" y="0" width="5" height="20" rx="1.5" fill="#34d399" class="eq b5"/>
+      </g>
+    </g>
+
+    <!-- Outer Crisp Border -->
+    <rect x="0.5" y="0.5" width="899" height="255" rx="14" fill="none" stroke="#1e3a5f" stroke-width="1"/>
+  </g>
+</svg>
