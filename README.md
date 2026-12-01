@@ -67,13 +67,13 @@ class HasanUmut:
 
 <br/>
 
-### Contribution Activity
+### 3D Contribution Skyline
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hasan3-spec/hasan3-spec/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hasan3-spec/hasan3-spec/output/github-contribution-grid-snake-light.svg" />
-    <img alt="Contribution Snake" src="https://raw.githubusercontent.com/hasan3-spec/hasan3-spec/output/github-contribution-grid-snake-dark.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hasan3-spec/hasan3-spec/output/profile-night-view.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hasan3-spec/hasan3-spec/output/profile-night-view.svg" />
+    <img alt="3D Contribution Skyline" src="https://raw.githubusercontent.com/hasan3-spec/hasan3-spec/output/profile-night-view.svg" width="100%" />
   </picture>
 </p>
 
