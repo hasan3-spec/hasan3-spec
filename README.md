@@ -6,21 +6,11 @@
 
 ### About
 
-```python
-from dataclasses import dataclass
+I'm a **Computer Engineering student** based in Türkiye, focused on building reliable software and deep learning systems from solid first principles. I care equally about mathematical rigor and clean, reproducible engineering.
 
-@dataclass(frozen=True)
-class HasanUmut:
-    role: str = "Computer Engineering Student"
-    location: str = "Türkiye"
-    focus: tuple = (
-        "Deep Learning & Computer Vision",
-        "Algorithms & Data Structures",
-        "Software Engineering & Systems",
-    )
-    currently_building: str = "Reproducible AI & engineering projects"
-    philosophy: str = "Measure carefully, design cleanly, ship reliably."
-```
+- **AI & Computer Vision** — Designing domain-aware neural architectures, evaluating models beyond surface metrics, and prioritizing explainability and robustness.
+- **Software & Systems** — Building on core fundamentals across algorithms, data structures, object-oriented design, relational databases, and Linux environments.
+- **Current Focus** — Expanding my portfolio with end-to-end academic and personal projects that bridge research concepts with usable tools.
 
 <br/>
 
