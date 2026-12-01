@@ -67,10 +67,10 @@ class HasanUmut:
 
 <br/>
 
-### System & Signal HUD
+### Neural Pipeline
 
 <p align="center">
-  <img src="./assets/terminal-wave.svg" alt="Animated Linux Terminal and Neon Signal Wave" width="100%" />
+  <img src="./assets/neural-flow.svg" alt="Animated Neural Network Forward Signal Flow" width="100%" />
 </p>
 
 <br/>
